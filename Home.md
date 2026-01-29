@@ -128,18 +128,21 @@ A: Yes! Videofy supports 4K, 2K, 1080p, and lower resolutions.
 A: Input: .mp4, .mkv, .mov, .avi, .webm, .flv, .wmv, .ts, .m2ts, and more.
 Output: .mp4, .mkv, .mov, .webm, .avi, .ts, .m4v.
 
-**Q: Can I stop a process safely?
+**Q: Can I stop a process safely?**
 A: Yes. Clicking "STOP PROCESSING" will finish the current frame and shut down the FFmpeg engine cleanly. It will even attempt to delete the incomplete "temp" file to keep your folders clean.
 
-**Q: What happens if I run out of space? 
+**Q: What happens if I run out of space?** 
 A: Videofy monitors your drive each time it processes a file. If you fall below your "Low Disk Buffer" (configurable in settings), the app will automatically Pause and alert you. Once you free up space, just hit Resume.
 
-**Q: Why are my Trim options disabled in the Split Tab? 
+**Q: Why are my Trim options disabled in the Split Tab?** 
 A: Trimming is disabled for safety. The Split Tab is an "Instant" mode (Stream Copy). If you need to trim and split, you should trim the video in the Compress/Conversion Tab first.
 
-**Q: Can I set different Encoders for different files? 
+**Q: Can I set different Encoders for different files?**
 A: Not currently. The Encoder (NVIDIA/AMD/CPU) is a hardware-level global setting and applies to the entire session to ensure stability.
 
+
+**Q: Do I need to click "Save" for each file custom settings?**
+A: No. The settings are saved the moment you change them in the popup. You can click anywhere else on the screen to close the flyout and move to the next file.
 
 ---
 
