@@ -140,8 +140,7 @@ A: Trimming is disabled for safety. The Split Tab is an "Instant" mode (Stream C
 **Q: Can I set different Encoders for different files? 
 A: Not currently. The Encoder (NVIDIA/AMD/CPU) is a hardware-level global setting and applies to the entire session to ensure stability.
 
-**Q: Do I need to click "Save" for each file custom settings? 
-A: No. The settings are saved the moment you change them in the popup. You can click anywhere else on the screen to close the flyout and move to the next file.
+
 ---
 
 **Videofy v1.4.0**
