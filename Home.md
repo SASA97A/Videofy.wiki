@@ -33,7 +33,7 @@
 
 ---
 
-## 📖 Feature Guide
+## Feature Guide
 
 ### 1. Compression (Optimizer)
 
